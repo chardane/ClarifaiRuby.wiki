@@ -1,0 +1,10 @@
+# ClarifaiRuby
+- [Getting Started](#)
+- [Bug Reports](#)
+- [Contributions](#)
+
+### Resources & Extras
+- [Clarifai API Documentation](https://developer.clarifai.com/)
+- [Clarifai Organization Repos](https://github.com/clarifai)
+- [Clarifai Tech Blog](http://blog.clarifai.com/)
+- [Clarifai Bounties](http://blog.clarifai.com/bounties/#.VvRSRpMrKHo)
