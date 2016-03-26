@@ -1,5 +1,5 @@
 # ClarifaiRuby
-- [Getting Started](#)
+- [Getting Started](/chardane/ClarifaiRuby/wiki/Getting-Started)
 - [Bug Reports](#)
 - [Contributions](#)
 
