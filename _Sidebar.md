@@ -8,3 +8,4 @@
 - [Clarifai Organization Repos](https://github.com/clarifai)
 - [Clarifai Tech Blog](http://blog.clarifai.com/)
 - [Clarifai Bounties](http://blog.clarifai.com/bounties/#.VvRSRpMrKHo)
+- [Clarifai Support](https://developer.clarifai.com/support/)
