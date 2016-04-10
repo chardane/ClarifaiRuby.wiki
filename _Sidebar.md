@@ -1,7 +1,7 @@
 # ClarifaiRuby
 - [Getting Started](/chardane/ClarifaiRuby/wiki/Getting-Started)
-- [Bug Reports](#)
-- [Contributions](#)
+- [Bug Reports](https://github.com/chardane/ClarifaiRuby/blob/master/.github/CONTRIBUTING.md#reporting-bugs)
+- [Contributions](https://github.com/chardane/ClarifaiRuby/blob/master/.github/CONTRIBUTING.md)
 
 ### Resources & Extras
 - [Clarifai API Documentation](https://developer.clarifai.com/)
