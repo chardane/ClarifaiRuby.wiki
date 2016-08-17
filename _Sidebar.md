@@ -1,6 +1,6 @@
 # ClarifaiRuby
 - [Getting Started](/chardane/ClarifaiRuby/wiki/Getting-Started)
-  - [Prerequisites](/chardane/ClarifaiRuby/wiki/Getting-Started#Prerequisites)
+  - [Prerequisites](/chardane/ClarifaiRuby/wiki/Getting-Started#prerequisites)
 - [Bug Reports](../blob/master/.github/CONTRIBUTING.md#reporting-bugs)
 - [Contributions](../blob/master/.github/CONTRIBUTING.md)
 
